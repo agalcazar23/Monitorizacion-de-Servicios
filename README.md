@@ -8,11 +8,9 @@
 
 [3.- Monitorización Servidor Web Hanoi](3.md)
 
-[4.- Monitorización Servidor MariaDB](4.md)
+[4.- Monitorización Firewall Roma](4.md)
 
-[5.- Monitorización Firewall Roma](5.md)
-
-[6.- Monitorización de la Red](6.md)
+[5.- Monitorización de la Red](5.md)
 
 ---
 
