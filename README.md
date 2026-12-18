@@ -14,6 +14,8 @@
 
 [6.- Alertas](6.md)
 
+[7.- Guión Resumido](7.md)
+
 ---
 
 Daniel Romero Marín y Álvaro García Alcázar
